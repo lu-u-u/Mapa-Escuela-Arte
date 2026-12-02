@@ -97,3 +97,9 @@ boton2.addEventListener("click", function () {
   document.getElementById("planta0A").classList.add("activo");
 });
 
+const boton3 = document.getElementById("inicio");
+
+boton3.addEventListener("click", function () {
+  document.getElementById("plantaSA").classList.remove("activo");
+  document.getElementById("planta0A").classList.add("activo");
+});
