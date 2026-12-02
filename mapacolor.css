@@ -156,7 +156,7 @@
 }
 
 [id^="ir-piso"]:hover {
-  fill: url(#degradadoHover); /* Referencia al degradado SVG */
+  fill: url(#degradadoHover); 
   stroke-width: 3;
 }
 
@@ -167,11 +167,12 @@
  
 .map-app {
   width: 100vw;
-  height: 100vh;
+  height: 100
+  vh;
   display: flex;
   position: relative;
-  border-top: 10px solid #e71e73;
   border-bottom: 10px solid #e71e73;
+  margin-top: 10px;
 }
 
 .contenido-previo {
@@ -268,3 +269,25 @@ border-radius: 6px;
 margin: 12px 0;   
 }
 
+.mainmenu{
+width: 180px;
+height: 20px;
+padding: 20px;
+font-family: Brother-1816-Regular, 'Brother 1816', system-ui, sans-serif;
+color: #ffff;
+background: #e71e73;
+border-radius: 10px;
+display: flex;
+flex-direction: row;
+align-items: center;
+gap: 30px;
+}
+
+.banner{ 
+  width: 50vw;
+  height: 50vh;
+  display: flex;
+  position: center;
+  border-bottom: 10px  solid #e71e73;
+  margin-bottom: 10px;
+}
