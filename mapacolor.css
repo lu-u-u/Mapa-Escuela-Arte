@@ -164,7 +164,7 @@
 #PISO0A text {
   pointer-events: none;
 }
- 
+
 .map-app {
   width: 100vw;
   height: 100
@@ -270,7 +270,7 @@ margin: 12px 0;
 }
 
 .mainmenu{
-width: 180px;
+width: 100%;
 height: 20px;
 padding: 20px;
 font-family: Brother-1816-Regular, 'Brother 1816', system-ui, sans-serif;
@@ -280,14 +280,76 @@ border-radius: 10px;
 display: flex;
 flex-direction: row;
 align-items: center;
-gap: 30px;
+gap: 20px;
 }
 
 .banner{ 
   width: 50vw;
   height: 50vh;
   display: flex;
+  flex-direction: row;
   position: center;
   border-bottom: 10px  solid #e71e73;
   margin-bottom: 10px;
+}
+
+.menu-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.menu-link h3 {
+  margin: 0;
+}
+
+.galeria { 
+  display: grid; 
+  grid-template-columns: 1fr; 
+  gap: 16px; 
+}
+
+.galeria { 
+  grid-template-columns: 1fr; } 
+  @media (min-width: 600px) {
+   .galeria {
+    grid-template-columns: repeat(2, 1fr); 
+  } 
+} 
+
+@media (min-width: 900px) {
+ .galeria {
+  grid-template-columns: repeat(3, 1fr); 
+  } 
+}
+
+
+* {
+ box-sizing: border-box; 
+}
+
+.galeria article {
+  cursor: pointer;
+  overflow: hidden;
+  border-radius: 8px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.galeria article:hover {
+  transform: scale(1.04);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
+  z-index: 1;
+}
+
+
+
+.menu-link {
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+ 
+.menu-link:hover {
+  background: #ffff;
+  color: #e71e73;
+  border-radius: 10px;
+  padding: 5px;
 }
